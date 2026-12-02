@@ -10,7 +10,7 @@ menampilkan sudut panel dan status pelacakan, lampu hijau menyala saat
 panel sudah "terkunci" menghadap matahari, dan saat malam tiba panel
 diparkir tegak menunggu matahari terbit.
 
-Video: link menyusul setelah upload
+Video: https://www.youtube.com/shorts/xYsT61NcEcE
 
 ## Yang dibutuhkan
 
