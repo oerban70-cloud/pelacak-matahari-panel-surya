@@ -1,4 +1,9 @@
 /*
+ * Video YouTube (Short): https://www.youtube.com/shorts/xYsT61NcEcE
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
  * Pelacak Matahari Panel Surya Otomatis — ESP32 + 2x LDR + Servo SG90 + LCD I2C
  *
  * Cara kerja:
